@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1763845285 source:c:\users\rodoh\onedrive\desktop\test\sierpinskitriangle\main.c
+	<windows.h>
+	<gl/gl.h>
+	<time.h>
+	<math.h>
+

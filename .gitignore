@@ -1,0 +1,70 @@
+# Объектные файлы
+*.o
+*.obj
+*.ko
+
+# Исполняемые файлы
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+
+# Файлы сборки
+build/
+dist/
+*.a
+*.lib
+
+# Файлы отладки
+*.pdb
+*.idb
+*.ilk
+
+# Файлы проектов (IDE)
+*.sln
+*.vcxproj*
+*.project
+*.cbp
+*.workspace
+
+# Файлы редакторов/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Файлы зависимостей (CMake)
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+
+# Файлы шейдеров (скомпилированные, если есть)
+*.spv
+*.cso
+
+# Прекомпилированные заголовки
+*.gch
+*.pch
+
+# Файлы пакетов
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Пользовательские настройки (если нужно)
+config.local
+settings.ini
